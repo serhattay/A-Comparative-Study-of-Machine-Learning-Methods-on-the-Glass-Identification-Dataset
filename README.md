@@ -1,0 +1,2 @@
+# A-Comparative-Study-of-Machine-Learning-Methods-on-the-Glass-Identification-Dataset
+This project applies statistical and machine learning methods to the Glass Identification dataset, combining exploratory data analysis, feature engineering, and dimensionality reduction with regularized regression and neural networks. Models are evaluated via cross-validation to study generalization and bias–variance trade-offs.
